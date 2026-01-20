@@ -4,7 +4,6 @@ import 'package:flutter/material.dart';
 import 'package:web_socket_channel/web_socket_channel.dart';
 import 'package:image_picker/image_picker.dart';
 import 'package:http/http.dart' as http;
-import 'dart:io';
 
 class WebSocketChatScreen extends StatefulWidget {
   final String guestId;
